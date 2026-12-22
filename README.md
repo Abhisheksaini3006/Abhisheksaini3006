@@ -1,19 +1,17 @@
 # Abhishek Saini
 
-Cybersecurity student interested in SOC work and security monitoring. I’m using projects to practise working with alerts, logs and suspicious URLs.
+I’m a cybersecurity student building small projects to practise alert triage, log review and web security. I’m looking for an internship where I can keep learning in a SOC or security operations team.
 
 ## Projects
 
-- [Wazuh alert dashboard](https://github.com/Abhisheksaini3006/Ai-Assisted-Threat-Detection-and-Investigation-Platform-for-SOC-analyst) — A Python dashboard for reviewing Wazuh alerts, grouping repeated activity and seeing why alerts rank highly.
-- [PhishLens](https://github.com/Abhisheksaini3006/PhishLens) — A Java web app that scores URLs with rules and lets a reviewer inspect the result. It includes tests and Docker Compose.
-- [Snort alert lab](https://github.com/Abhisheksaini3006/IDS-Snort-IAM) — Notes and scripts for reviewing Snort alerts and annotating source IPs.
+- [Wazuh alert dashboard](https://github.com/Abhisheksaini3006/Ai-Assisted-Threat-Detection-and-Investigation-Platform-for-SOC-analyst) — A Python dashboard that combines Wazuh rule severity, an Isolation Forest score and repeated-event patterns to help rank alerts for review.
+- [PhishLens](https://github.com/Abhisheksaini3006/PhishLens) — A Java app for checking URLs with rule-based scoring. It shows the reasons behind a score and includes tests and Docker Compose.
+- [Snort alert lab](https://github.com/Abhisheksaini3006/IDS-Snort-IAM) — A small lab for reviewing Snort alerts and annotating source IPs.
 
-## Tools I’ve used
+## Tools
 
 Python, Java, SQL, Wazuh, Snort and MySQL.
 
-## Currently learning
+## Learning now
 
-Alert triage and incident investigation.
-
-I’m looking for a cybersecurity internship or an entry-level SOC opportunity.
+SOC alert triage and incident investigation.
