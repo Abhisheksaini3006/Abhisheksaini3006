@@ -1,23 +1,19 @@
-# Hi, I'm Abhishek Saini 👋
+# Abhishek Saini
 
-**Cybersecurity student | Aspiring SOC Analyst**
+Cybersecurity student interested in SOC work and security monitoring. I’m using projects to practise working with alerts, logs and suspicious URLs.
 
-I build projects around security monitoring, alert triage and investigation. I'm seeking cybersecurity internships and entry-level SOC opportunities.
+## Projects
 
-## Featured projects
+- [Wazuh alert dashboard](https://github.com/Abhisheksaini3006/Ai-Assisted-Threat-Detection-and-Investigation-Platform-for-SOC-analyst) — A Python dashboard for reviewing Wazuh alerts, grouping repeated activity and seeing why alerts rank highly.
+- [PhishLens](https://github.com/Abhisheksaini3006/PhishLens) — A Java web app that scores URLs with rules and lets a reviewer inspect the result. It includes tests and Docker Compose.
+- [Snort alert lab](https://github.com/Abhisheksaini3006/IDS-Snort-IAM) — Notes and scripts for reviewing Snort alerts and annotating source IPs.
 
-| Project | What it demonstrates |
-| --- | --- |
-| [SOC Threat Detection & Investigation Platform](https://github.com/Abhisheksaini3006/Ai-Assisted-Threat-Detection-and-Investigation-Platform-for-SOC-analyst) | Offline Python dashboard for prioritizing Wazuh alerts, grouping repeated activity and tracing source records. |
-| [PhishLens](https://github.com/Abhisheksaini3006/PhishLens) | Java web application for explainable, rule-based URL scoring and analyst review. Includes Docker Compose and tests. |
-| [Snort Alert Enrichment Lab](https://github.com/Abhisheksaini3006/IDS-Snort-IAM) | Lab exploration of Snort alerts and source IP annotations. |
+## Tools I’ve used
 
-## Skills and interests
+Python, Java, SQL, Wazuh, Snort and MySQL.
 
-- **Security:** SOC workflows, SIEM, Wazuh, Snort, log analysis, alert triage
-- **Programming:** Python, Java, SQL
-- **Learning focus:** Detection engineering and incident response
+## Currently learning
 
-## Connect
+Alert triage and incident investigation.
 
-Feel free to connect with me through GitHub.
+I’m looking for a cybersecurity internship or an entry-level SOC opportunity.
